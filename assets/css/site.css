@@ -340,6 +340,11 @@ body {
   gap: var(--space-lg);
 }
 
+.transmissions__more {
+  margin-top: var(--space-xl);
+  text-align: center;
+}
+
 .transmission {
   display: flex;
   align-items: flex-start;
